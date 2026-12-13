@@ -92,17 +92,17 @@ Open the local URL printed by Vite. Its development proxy forwards the dashboard
 ### 1. Repository review
 
 - **How Code0 helped:** Traced the dashboard requests through the Vite proxy, Express routes, and Mongoose model to describe how the frontend and API fit together.
-- **What you verified:** The frontend lint and production build passed before the date-display change. A ticket remained after a page reload.
+- **What i verified:** The frontend lint and production build passed before the date-display change. A ticket remained after a page reload.
 - **Outcome:** The dashboard and API use matching ticket endpoints, and the reload check confirmed a created ticket was still available afterward.
 
 ### 2. Fixing the hard-coded day, greeting, and year
 
 - **How Code0 helped:** Replaced the fixed weekday and greeting with values based on the browser's current local date and time, and made the footer year automatic.
-- **What you verified:** The displayed day, greeting, and year were correct.
+- **What i verified:** The displayed day, greeting, and year were correct.
 - **Outcome:** Those dashboard labels now update from the current date and time rather than fixed text.
 
 ### 3. Validation and error handling review
 
 - **How Code0 helped:** Explained the server's Mongoose field checks, restricted status update, and HTTP error responses in plain language.
-- **What you verified:** The browser blocked submission of an empty ticket form.
+- **What i verified:** The browser blocked submission of an empty ticket form.
 - **Outcome:** The client-side empty-form check is verified. Server validation and error responses were reviewed in code, not separately runtime-tested.
